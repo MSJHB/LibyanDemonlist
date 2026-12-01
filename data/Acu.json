@@ -42,6 +42,13 @@
             "link": "",
             "percent": 100,
             "hz": null
+            },
+        {
+            "user": "Abdozd",
+            "link": "",
+            "percent": 100,
+            "hz": 120
+        },
         }
     ]
 }
