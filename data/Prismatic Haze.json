@@ -1,0 +1,17 @@
+{
+    "id": 59899374,
+    "name": "Prismatic Haze",
+    "author": "Cirtrax",
+    "creators": ["Gizbro", "Cirtrax"],
+    "verification": "https://www.youtube.com/watch?v=Bx2bJW19ocA",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Chief Adamulla",
+            "link": "https://www.youtube.com/watch?v=Bx2bJW19ocA",
+            "percent": 100,
+            "hz": 144
+        }
+    ]
+}
